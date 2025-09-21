@@ -6,7 +6,7 @@ package com.mycompany.calculodescuento.java;
 
 /**
  *
- * @author FAMILIA G.A
+ * @author Jairo Mamallacta
  */
 public class CalculoDescuentoJava {
     public static double calcularDescuento(double montoTotal, double porcentajeDescuento) {
